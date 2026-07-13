@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>catalogo de productos con MVC</title>
+</head>
+<body>
+    
+    <h1>catalogo de productos</h1>
+    <% productos.forEach(producto =>{%>
+    <div>
+        <h3> <%=producto.nombre %</h3>
+        <p>precio : S/ <%= producto.precio</p>
+
+
+    </div>
+    <% })%>
+</body>
+</html>
